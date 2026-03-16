@@ -1,0 +1,447 @@
+{
+  "intents": [
+    {
+      "tag": "greeting",
+      "display_name": "Saludos",
+      "patterns": [
+        "hola", "buenos dias", "buenas tardes", "buenas noches",
+        "que tal", "hey", "saludos", "como estas", "buen dia",
+        "hola que tal", "hola buenas", "buenas", "holi", "ola",
+        "hola como estas", "que onda", "hola buen dia",
+        "hola buenas tardes", "hola buenas noches", "como te va",
+        "que hay", "hola a todos", "hola compustore",
+        "hola necesito ayuda", "hola me pueden ayudar",
+        "hola estoy buscando ayuda", "hay alguien ahi",
+        "me puedes ayudar", "necesito asistencia"
+      ],
+      "responses": [
+        "¡Hola! 😊 Bienvenido a CompuStore. Soy tu asistente virtual y estoy aquí para ayudarte con todo lo relacionado a computadoras, componentes y accesorios. ¿En qué puedo ayudarte hoy?",
+        "¡Hola! Qué gusto saludarte. Soy el asistente de CompuStore. Puedo ayudarte con información sobre productos, precios, garantías, soporte técnico y mucho más. ¿Qué necesitas?",
+        "¡Bienvenido a CompuStore! 🖥️ Estoy listo para ayudarte. Cuéntame, ¿qué estás buscando hoy?",
+        "¡Hola! Me alegra que nos visites. ¿Buscas algún producto en particular o necesitas asesoramiento?"
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "farewell",
+      "display_name": "Despedidas",
+      "patterns": [
+        "adios", "hasta luego", "nos vemos", "chao", "bye",
+        "hasta pronto", "me voy", "gracias adios", "bye bye",
+        "nos vemos luego", "hasta la proxima", "que descanses",
+        "buenas noches adios", "me retiro", "eso es todo",
+        "eso seria todo", "no necesito nada mas", "listo gracias adios",
+        "ya no necesito nada", "ya me voy", "hasta manana",
+        "con eso es suficiente", "muy bien eso es todo",
+        "fue todo lo que necesitaba", "ya tengo la informacion"
+      ],
+      "responses": [
+        "¡Hasta luego! Fue un gusto ayudarte. Recuerda que estamos disponibles cuando nos necesites. 🖥️",
+        "¡Nos vemos! Espero haberte sido de ayuda. No dudes en volver si tienes más preguntas.",
+        "¡Adiós! Que tengas un excelente día. En CompuStore siempre estaremos para ti.",
+        "¡Hasta pronto! Si necesitas algo más en el futuro, aquí estaré. 😊"
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "thanks",
+      "display_name": "Agradecimientos",
+      "patterns": [
+        "gracias", "muchas gracias", "te agradezco", "genial gracias",
+        "perfecto gracias", "ok gracias", "excelente", "mil gracias",
+        "te lo agradezco mucho", "muy amable", "eres muy amable",
+        "gracias por la ayuda", "gracias por tu ayuda",
+        "gracias por la informacion", "se agradece", "super gracias",
+        "vale gracias", "buenisimo gracias", "gracias crack",
+        "genial muchas gracias", "eso me ayuda mucho gracias",
+        "excelente informacion gracias", "justo lo que necesitaba",
+        "perfecto eso era lo que buscaba", "me sirvio mucho"
+      ],
+      "responses": [
+        "¡De nada! Me alegra haber podido ayudarte. ¿Hay algo más en lo que pueda asistirte?",
+        "¡Con mucho gusto! Estoy aquí para lo que necesites. No dudes en preguntar si surge algo más. 😊",
+        "¡No hay de qué! Es un placer ayudarte. ¿Necesitas información sobre algún otro tema?",
+        "¡Me alegra que te haya sido útil! ¿Puedo ayudarte con algo más?"
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "laptop_info",
+      "display_name": "Información sobre Laptops",
+      "patterns": [
+        "laptops", "computadoras portatiles", "notebook", "portatil",
+        "que laptops tienen", "muestrame las laptops", "laptops disponibles",
+        "necesito una laptop", "quiero comprar una laptop", "laptop para trabajo",
+        "laptop para estudiar", "laptop gamer", "laptop para programar",
+        "tienen laptops", "venden laptops", "catalogo de laptops",
+        "quiero ver laptops", "busco una laptop", "ando buscando una laptop",
+        "me interesa una laptop", "laptop para la universidad",
+        "laptop para ingenieria", "laptop para diseno grafico",
+        "laptop para edicion de video", "laptop para oficina",
+        "laptop buena y barata", "laptop economica",
+        "laptop de buena calidad", "laptop potente",
+        "laptop con buena bateria", "laptop ligera",
+        "laptop para mi hijo", "laptop para la escuela",
+        "laptop para trabajar desde casa", "laptop para home office",
+        "cuales son sus mejores laptops", "laptop mas vendida",
+        "que laptop me recomiendan", "laptop para uso diario",
+        "laptop para programacion", "laptop con buen procesador",
+        "quiero una computadora portatil", "portatiles disponibles",
+        "notebook para estudiantes", "laptop nueva",
+        "necesito cambiar mi laptop", "laptop 2024", "laptop 2025"
+      ],
+      "responses": [
+        "En CompuStore tenemos varias líneas de laptops para cada necesidad:\n\n💻 **Línea Básica** (desde $450):\nIdeales para tareas de oficina, navegación web y estudio.\n• Procesadores Intel Core i3/i5\n• 8GB RAM, 256GB SSD\n• Pantallas de 14\" y 15.6\"\n\n💼 **Línea Profesional** (desde $800):\nPara trabajo exigente, programación y multitarea.\n• Procesadores Intel Core i7/AMD Ryzen 7\n• 16GB RAM, 512GB SSD\n• Pantallas Full HD IPS\n\n🎮 **Línea Gamer** (desde $1,200):\nPara gaming, diseño gráfico y edición de video.\n• Procesadores Intel Core i9/AMD Ryzen 9\n• 32GB RAM, 1TB SSD\n• Tarjetas gráficas NVIDIA RTX\n• Pantallas de alta tasa de refresco\n\n¿Te interesa alguna línea en particular? Puedo darte más detalles sobre modelos específicos.",
+        "¡Claro! Déjame contarte sobre nuestras laptops disponibles:\n\nPara **uso básico y estudio** te recomendaría nuestra línea desde $450 con Intel Core i3/i5 y 8GB RAM.\n\nSi necesitas algo más **profesional**, tenemos opciones con Core i7/Ryzen 7 y 16GB RAM desde $800.\n\nY para **gaming o trabajo creativo**, nuestras laptops gamer con RTX y 32GB RAM arrancan desde $1,200.\n\nCuéntame, ¿para qué la necesitas? Así puedo recomendarte la mejor opción. 😊"
+      ],
+      "context_set": "laptops"
+    },
+    {
+      "tag": "desktop_info",
+      "display_name": "Información sobre Computadoras de Escritorio",
+      "patterns": [
+        "computadoras de escritorio", "desktop", "pc de escritorio", "torre",
+        "pc gamer", "computadora para oficina",
+        "quiero una pc", "computadoras armadas", "pc armada",
+        "quiero armar una pc", "pc para gaming", "pc para jugar",
+        "quiero comprar una desktop", "pc de torre",
+        "computadora de mesa", "equipo de escritorio",
+        "computadora fija", "pc para trabajar",
+        "pc para edicion", "pc para streaming",
+        "armar mi propia pc", "quiero una computadora potente",
+        "pc para renderizado", "pc para diseño",
+        "workstation", "estacion de trabajo",
+        "computadora para la casa", "pc para el hogar",
+        "pc completa", "escritorio completo",
+        "computadora todo en uno", "all in one",
+        "cuales pc de escritorio tienen", "venden computadoras de escritorio",
+        "busco una computadora de escritorio", "necesito una pc de escritorio",
+        "que desktop me recomiendan", "pc buena para juegos",
+        "computadora para programar", "pc para desarrollo",
+        "pc silenciosa", "pc compacta", "mini pc"
+      ],
+      "responses": [
+        "Nuestras computadoras de escritorio se adaptan a cualquier necesidad:\n\n🏢 **PC Oficina** (desde $350):\n• Intel Core i3, 8GB RAM, 256GB SSD\n• Perfecta para trabajo diario, navegación y ofimática\n\n⚡ **PC Workstation** (desde $900):\n• Intel Core i7/AMD Ryzen 7, 32GB RAM, 512GB SSD\n• Para profesionales, desarrollo de software y creación de contenido\n\n🎮 **PC Gamer** (desde $1,500):\n• Intel Core i9/AMD Ryzen 9, 64GB RAM, 2TB SSD\n• NVIDIA RTX 4070/4080, máximo rendimiento en gaming\n\n🔧 **PC a Medida**:\n¡Armamos tu PC con las especificaciones exactas que necesites! Solo dinos tu presupuesto y uso.\n\n¿Cuál se ajusta más a lo que buscas?",
+        "¡Tenemos excelentes opciones en PCs de escritorio!\n\nDesde PCs de oficina básicas por $350 hasta workstations profesionales y equipos gamer de alto rendimiento.\n\nTambién ofrecemos el servicio de **armado a la medida**: tú eliges los componentes y nosotros la armamos con garantía.\n\nCuéntame, ¿para qué uso la necesitas? ¿Tienes un presupuesto definido?"
+      ],
+      "context_set": "desktops"
+    },
+    {
+      "tag": "peripherals_info",
+      "display_name": "Periféricos y Accesorios",
+      "patterns": [
+        "perifericos", "accesorios", "teclado", "mouse", "raton",
+        "monitor", "pantalla", "audifonos", "auriculares", "webcam",
+        "camara web", "impresora", "cables", "hub usb", "mousepad",
+        "teclado mecanico", "teclado inalambrico", "teclado gamer",
+        "mouse gamer", "mouse inalambrico", "mouse ergonomico",
+        "monitor gamer", "monitor para diseño", "monitor curvo",
+        "monitor 4k", "monitor ultrawide",
+        "audifonos gamer", "audifonos bluetooth", "audifonos con microfono",
+        "bocinas", "parlantes", "altavoces",
+        "base para laptop", "soporte para monitor",
+        "adaptador", "docking station", "hub", "cable hdmi",
+        "cable usb", "cargador", "cargador para laptop",
+        "mochila para laptop", "funda para laptop",
+        "que perifericos venden", "accesorios para pc",
+        "accesorios para laptop", "necesito un teclado",
+        "busco un mouse", "quiero un monitor nuevo",
+        "necesito una impresora", "tienen webcams",
+        "tapete para mouse", "alfombrilla", "pad para mouse",
+        "silla gamer", "escritorio gamer",
+        "microfono", "microfono usb", "microfono para streaming"
+      ],
+      "responses": [
+        "Contamos con una amplia variedad de periféricos y accesorios:\n\n🖥️ **Monitores**: Desde 21\" hasta 34\" ultrawide\n• Full HD, 2K y 4K\n• Gaming (144Hz+), profesionales y curvos\n• Marcas: LG, Samsung, ASUS, Dell\n\n⌨️ **Teclados**: Mecánicos, de membrana, inalámbricos\n• Marcas: Logitech, HyperX, Razer, Corsair\n• Desde $25\n\n🖱️ **Mouse/Ratones**: Ergonómicos, gaming, inalámbricos\n• Desde $15\n\n🎧 **Audio**: Audífonos gaming, Bluetooth, con micrófono\n• Micrófonos USB para streaming\n• Bocinas/parlantes\n• Desde $25\n\n📷 **Webcams**: HD y Full HD para videollamadas y streaming\n\n🖨️ **Impresoras**: Inkjet y láser, desde $80\n\n💼 **Accesorios**: Bases para laptop, mochilas, docking stations, cables, hubs USB\n\n¿Buscas algo específico? Puedo ayudarte a elegir el mejor para tu uso.",
+        "¡Tenemos de todo en periféricos!\n\nDesde monitores gaming hasta impresoras, pasando por teclados mecánicos, mouse ergonómicos, audífonos y accesorios diversos.\n\nDime qué tipo de periférico necesitas y para qué lo usarás, así te recomiendo la mejor opción. 😊"
+      ],
+      "context_set": "peripherals"
+    },
+    {
+      "tag": "components_info",
+      "display_name": "Componentes de PC",
+      "patterns": [
+        "componentes", "partes de pc", "procesador", "tarjeta grafica",
+        "memoria ram", "disco duro", "ssd", "fuente de poder",
+        "mother board", "tarjeta madre", "placa base", "gpu",
+        "cpu", "ventilador", "cooler", "gabinete", "case",
+        "quiero armar una pc", "piezas para computadora",
+        "componentes internos", "hardware",
+        "tarjeta de video", "grafica", "nvme",
+        "fuente de alimentacion", "psu", "power supply",
+        "disipador", "refrigeracion", "refrigeracion liquida",
+        "pasta termica", "thermal paste",
+        "cable sata", "ventiladores para pc", "fans",
+        "ryzen", "intel core", "nvidia", "radeon",
+        "rtx 4060", "rtx 4070", "rtx 4080", "rtx 4090",
+        "quiero mejorar mi pc", "actualizar mi computadora",
+        "upgrade", "ampliar ram", "cambiar disco duro",
+        "cambiar tarjeta grafica", "cambiar procesador",
+        "que componentes necesito", "que necesito para armar una pc",
+        "lista de componentes", "partes para armar pc",
+        "cuello de botella", "bottleneck",
+        "necesito mas ram", "necesito mas almacenamiento",
+        "quiero mas potencia", "mejorar rendimiento"
+      ],
+      "responses": [
+        "Tenemos todos los componentes que necesitas para armar o mejorar tu PC:\n\n🔲 **Procesadores (CPU)**:\n• Intel Core i3 a i9 (12va, 13va y 14va gen)\n• AMD Ryzen 3 a 9 (serie 5000 y 7000)\n• Desde $120\n\n🎮 **Tarjetas Gráficas (GPU)**:\n• NVIDIA GeForce RTX 4060, 4070, 4080, 4090\n• AMD Radeon RX 7600, 7800 XT, 7900 XTX\n• Desde $250\n\n💾 **Memoria RAM**:\n• DDR4: 8GB, 16GB, 32GB\n• DDR5: 16GB, 32GB, 64GB\n• Desde $30\n\n📀 **Almacenamiento**:\n• SSD NVMe M.2 (hasta 7000 MB/s)\n• SSD SATA 2.5\"\n• HDD para almacenamiento masivo\n• Desde $40\n\n⚡ **Fuentes de Poder**:\n• 500W a 1000W, certificadas 80+ Bronze/Gold/Platinum\n• Desde $50\n\n🏗️ **Gabinetes y Tarjetas Madre**:\n• ATX, Micro-ATX, Mini-ITX\n• Con vidrio templado, RGB, airflow optimizado\n\n❄️ **Refrigeración**:\n• Disipadores de aire y refrigeración líquida (AIO)\n\n¿Qué componente necesitas? Te puedo asesorar sobre compatibilidad.",
+        "¡Con gusto! Tengo información sobre todos los componentes de PC.\n\nCuéntame: ¿estás armando una PC nueva desde cero o quieres mejorar/actualizar una existente? Así te doy recomendaciones más específicas según tu caso y presupuesto."
+      ],
+      "context_set": "components"
+    },
+    {
+      "tag": "price_query",
+      "display_name": "Consultas de Precios",
+      "patterns": [
+        "precio", "cuanto cuesta", "cuanto vale", "que precio tiene",
+        "precios", "costo", "cuanto sale", "es caro", "es barato",
+        "presupuesto", "rango de precios", "economico", "oferta",
+        "lista de precios", "dame los precios",
+        "cuanto me saldria", "cuanto me costaria",
+        "cual es el precio", "precio de laptops",
+        "precio de computadoras", "precio de monitores",
+        "cuanto es lo mas barato", "lo mas economico que tienen",
+        "que es lo mas caro", "tienen algo barato",
+        "opciones economicas", "algo accesible",
+        "no tengo mucho presupuesto", "estoy ajustado de dinero",
+        "que me alcanza con este presupuesto",
+        "tengo un presupuesto limitado", "opciones baratas",
+        "que es lo mas vendido", "mejor relacion calidad precio",
+        "algo bueno bonito y barato", "gama media",
+        "gama alta", "gama baja", "gama de entrada",
+        "tarifa", "tarifas", "cobran por", "cuanto cobran"
+      ],
+      "responses": [
+        "Nuestros rangos de precios principales son:\n\n💻 **Laptops**: desde $450 hasta $2,500\n🖥️ **Desktops**: desde $350 hasta $3,000+\n📺 **Monitores**: desde $120 hasta $800\n⌨️ **Periféricos**: desde $15 hasta $200\n🔧 **Componentes individuales**: desde $30 hasta $1,500\n\nPara un presupuesto ajustado, te recomiendo:\n• Laptop básica: ~$450-500\n• PC oficina: ~$350-400\n• Combo periféricos (teclado + mouse): ~$35-50\n\n¿Quieres que te arme una cotización según tu presupuesto?",
+        "¡Claro! Los precios varían según el tipo de producto y las especificaciones.\n\nIndícame qué producto te interesa y tu presupuesto aproximado, y te doy las mejores opciones dentro de ese rango. ¿Buscas algo para uso básico, profesional o gaming?"
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "warranty_info",
+      "display_name": "Garantías y Devoluciones",
+      "patterns": [
+        "garantia", "garantias", "devolucion", "devoluciones",
+        "politica de devolucion", "cambio", "cambios",
+        "se puede devolver", "tiene garantia", "cuanto dura la garantia",
+        "producto defectuoso", "no funciona", "fallo",
+        "quiero devolver un producto", "quiero mi dinero de vuelta",
+        "puedo cambiar mi producto", "el producto llego danado",
+        "me llego mal el producto", "tiene algun defecto",
+        "como hago una devolucion", "proceso de devolucion",
+        "garantia extendida", "puedo extender la garantia",
+        "se me descompuso", "dejo de funcionar",
+        "cuantos dias tengo para devolver", "plazo de devolucion",
+        "reembolso", "quiero un reembolso",
+        "garantia de fabrica", "cubre la garantia",
+        "que cubre la garantia", "que no cubre la garantia",
+        "mi equipo se daño", "necesito un cambio",
+        "el producto no era lo que esperaba",
+        "recibi un producto diferente", "producto equivocado",
+        "reclamo de garantia", "como hago un reclamo"
+      ],
+      "responses": [
+        "Nuestra política de garantía en CompuStore:\n\n🛡️ **Garantía estándar**: 1 año en todos los productos\n🛡️ **Garantía extendida**: Disponible por 2 o 3 años con costo adicional\n\n🔄 **Devoluciones**:\n• Aceptamos devoluciones dentro de los primeros **30 días**\n• El producto debe estar en su empaque original\n• Aplica para productos sin uso o con defectos de fábrica\n\n♻️ **Cambios**:\n• Cambio inmediato si presenta fallas de fábrica\n• Si quieres un producto diferente, aplica evaluación caso por caso\n\n💰 **Reembolsos**:\n• Procesados en 5-10 días hábiles al mismo método de pago original\n\n📋 **Requisitos**:\n• Factura o comprobante de compra\n• Producto en condiciones originales (cuando aplica)\n\n¿Necesitas hacer un reclamo de garantía o tienes alguna situación específica?",
+        "¡Con gusto te explico!\n\nTodos nuestros productos incluyen **1 año de garantía**. Si tienes algún problema, trae tu producto con tu factura y lo evaluamos sin costo.\n\nTambién aceptamos **devoluciones en los primeros 30 días**.\n\nCuéntame, ¿tienes algún problema con un producto que compraste?"
+      ],
+      "context_set": "warranty"
+    },
+    {
+      "tag": "payment_methods",
+      "display_name": "Métodos de Pago",
+      "patterns": [
+        "metodos de pago", "formas de pago", "como puedo pagar",
+        "aceptan tarjeta", "pago con tarjeta", "efectivo",
+        "transferencia", "credito", "debito", "financiamiento",
+        "meses sin intereses", "cuotas", "paypal",
+        "se puede pagar a plazos", "puedo pagar en cuotas",
+        "pago a meses", "tienen meses sin intereses",
+        "aceptan visa", "aceptan mastercard", "aceptan amex",
+        "american express", "pagan con mercado pago",
+        "pueden facturar", "necesito factura", "facturacion",
+        "pago en linea", "pago contra entrega",
+        "deposito bancario", "aceptan deposito",
+        "pago en efectivo tiene descuento",
+        "puedo pagar la mitad ahora", "apartar producto",
+        "puedo dar un enganche", "credito en tienda",
+        "opciones de financiamiento", "como es el financiamiento",
+        "que tarjetas aceptan", "aceptan todas las tarjetas"
+      ],
+      "responses": [
+        "En CompuStore aceptamos múltiples formas de pago:\n\n💵 **Efectivo**: En tienda física (5% de descuento en compras mayores a $300)\n\n💳 **Tarjeta de débito/crédito**:\n• Visa, Mastercard, American Express\n• Hasta **12 meses sin intereses** en compras mayores a $500 con tarjetas participantes\n\n🏦 **Transferencia bancaria**: A nuestras cuentas oficiales\n\n📱 **PayPal**: Para compras en línea\n\n📝 **Facturación**: Emitimos factura fiscal en todas las compras\n\n🔄 **Apartado**: Puedes apartar tu producto con el 30% de anticipo (hasta 30 días para liquidar)\n\n¿Deseas conocer más detalles sobre alguna opción de pago?",
+        "¡Aceptamos prácticamente todas las formas de pago!\n\nTarjetas de crédito y débito, efectivo (con 5% de descuento), transferencias, PayPal y hasta financiamiento a meses sin intereses.\n\nTambién emitimos factura fiscal. ¿Qué opción te conviene más?"
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "store_hours",
+      "display_name": "Horario y Ubicación de la Tienda",
+      "patterns": [
+        "horario", "horarios", "a que hora abren", "a que hora cierran",
+        "estan abiertos", "ubicacion", "direccion", "donde estan",
+        "donde queda la tienda", "como llego", "sucursal", "sucursales",
+        "abren los domingos", "abren los sabados",
+        "horario de atencion", "hora de cierre", "hora de apertura",
+        "estan abiertos hoy", "abren los feriados",
+        "abren los dias festivos", "horario fin de semana",
+        "tienen tienda fisica", "donde los puedo encontrar",
+        "en que ciudad estan", "tienen tienda en linea",
+        "pagina web", "sitio web", "tienda online",
+        "puedo ir a la tienda", "atencion presencial",
+        "tienen local", "direccion de la tienda",
+        "mapa", "como puedo llegar", "que tan lejos estan",
+        "tienen servicio a domicilio", "hacen envios",
+        "envian a todo el pais", "areas de cobertura",
+        "zonas de entrega", "envio internacional"
+      ],
+      "responses": [
+        "¡Aquí tienes toda la información de nuestra tienda!\n\n🕐 **Horarios de atención**:\n• Lunes a Viernes: 9:00 AM - 7:00 PM\n• Sábados: 10:00 AM - 5:00 PM\n• Domingos y días festivos: Cerrado\n\n📍 **Ubicación**:\nAv. Tecnología #456, Centro Comercial Digital, Local 12\n\n🌐 **Tienda en línea**: Disponible 24/7 en nuestra página web\n\n📦 **Envíos**:\n• Envío estándar a todo el país (3-5 días hábiles)\n• Envío express disponible (1-2 días hábiles)\n• Retiro en tienda gratis (disponible en 24 horas)\n\n¿Necesitas indicaciones para llegar o tienes alguna otra pregunta?",
+        "Nuestro horario es de lunes a viernes de 9 AM a 7 PM y sábados de 10 AM a 5 PM. Los domingos descansamos.\n\nEstamos en Av. Tecnología #456 en el Centro Comercial Digital. También puedes comprar 24/7 en nuestra tienda en línea con envío a todo el país. 📦"
+      ],
+      "context_set": ""
+    },
+    {
+      "tag": "tech_support",
+      "display_name": "Soporte Técnico",
+      "patterns": [
+        "soporte tecnico", "ayuda tecnica", "mi computadora no enciende",
+        "problema con mi pc", "necesito ayuda tecnica", "reparacion",
+        "mantenimiento", "formateo", "virus", "lenta", "se traba",
+        "pantalla azul", "no arranca", "servicio tecnico",
+        "mi laptop no carga", "mi pc esta muy lenta",
+        "mi computadora se apaga sola", "se reinicia sola",
+        "tiene un virus", "le entro un virus",
+        "necesito formatear", "instalar windows",
+        "instalar un programa", "problema con el internet",
+        "no detecta el wifi", "la pantalla parpadea",
+        "no tiene sonido", "no da video",
+        "no reconoce el usb", "se calienta mucho",
+        "hace mucho ruido", "el ventilador suena fuerte",
+        "la bateria no dura", "no carga la bateria",
+        "teclado no funciona", "mouse no funciona",
+        "mi pc no reconoce el disco duro",
+        "error al iniciar", "no carga el sistema operativo",
+        "actualizacion fallida", "necesito reinstalar",
+        "problema con drivers", "controladores",
+        "puedo llevar mi pc a reparar", "reparan a domicilio",
+        "cuanto cuesta una reparacion", "diagnostico",
+        "revision de computadora", "checkeo de pc",
+        "limpieza de computadora", "le hace falta mantenimiento",
+        "optimizar mi computadora", "hacer mas rapida mi pc"
+      ],
+      "responses": [
+        "Nuestro servicio de soporte técnico es muy completo:\n\n🔍 **Diagnóstico gratuito**: Evaluamos tu equipo sin costo para identificar el problema\n\n🧹 **Mantenimiento preventivo** (desde $30):\n• Limpieza interna y externa\n• Optimización del sistema operativo\n• Actualización de drivers\n\n🔧 **Reparación de hardware**:\n• Cambio de piezas con repuestos originales\n• Reparación de pantallas, teclados, puertos\n• Cambio de batería\n\n💻 **Reparación de software** (desde $25):\n• Formateo e instalación de sistema operativo\n• Eliminación de virus y malware\n• Recuperación de datos\n• Instalación de programas\n\n⬆️ **Upgrades/Mejoras**:\n• Ampliación de RAM\n• Cambio a SSD\n• Actualización de componentes\n\n🏠 **Servicio a domicilio**: Disponible con cita previa\n\nPuedes traer tu equipo a la tienda o agendar una visita. ¿Cuál es el problema que tienes?",
+        "¡Lamento que tengas problemas con tu equipo! Estoy aquí para ayudarte.\n\nCuéntame con más detalle qué pasa con tu computadora y trataré de orientarte. Si es necesario, puedes traerla a nuestra tienda para un **diagnóstico gratuito**.\n\n¿Qué síntomas presenta tu equipo?"
+      ],
+      "context_set": "support"
+    },
+    {
+      "tag": "order_status",
+      "display_name": "Estado de Pedidos",
+      "patterns": [
+        "estado de mi pedido", "rastrear pedido", "donde esta mi pedido",
+        "seguimiento", "cuando llega mi pedido", "numero de pedido",
+        "mi orden", "mi compra", "ya enviaron mi pedido", "tracking",
+        "quiero rastrear mi compra", "rastreo de paquete",
+        "numero de guia", "guia de envio",
+        "cuando me llega", "ya salio mi pedido",
+        "cuanto tarda en llegar", "demora del envio",
+        "mi pedido esta retrasado", "no me ha llegado mi pedido",
+        "hace dias que pedi", "ya paso mucho tiempo",
+        "no he recibido mi compra", "pedido perdido",
+        "donde esta mi paquete", "estatus de envio",
+        "paquete no entregado", "entrega pendiente",
+        "puedo cambiar la direccion de envio",
+        "quiero cancelar mi pedido", "cancelar orden",
+        "puedo modificar mi pedido", "agregar algo a mi pedido",
+        "confirmacion de compra", "comprobante de compra",
+        "recibo de compra", "factura de mi compra"
+      ],
+      "responses": [
+        "Para consultar el estado de tu pedido, necesito tu **número de orden** (formato: CS-XXXXX).\n\nTambién puedes rastrearlo directamente en nuestra página web en la sección **'Mis Pedidos'**.\n\n📦 **Tiempos de entrega estimados:**\n• Envío estándar: 3-5 días hábiles\n• Envío express: 1-2 días hábiles\n• Retiro en tienda: Disponible en 24 horas\n\n📋 **También puedo ayudarte con:**\n• Cancelación de pedidos (antes del envío)\n• Cambio de dirección de entrega\n• Solicitud de factura\n\n¿Tienes tu número de orden? Con gusto lo verifico.",
+        "¡Entiendo la inquietud! Para rastrear tu pedido necesito el número de orden que recibiste por correo al momento de la compra (formato CS-XXXXX).\n\nSi no lo encuentras, dime tu nombre y correo electrónico y buscamos tu orden en el sistema. ¿Cómo prefieres que lo busquemos?"
+      ],
+      "context_set": "orders"
+    },
+    {
+      "tag": "promotions",
+      "display_name": "Promociones y Descuentos",
+      "patterns": [
+        "promociones", "descuentos", "ofertas", "rebajas",
+        "hay algun descuento", "liquidacion",
+        "black friday", "cyber monday", "especial", "combo",
+        "hay promociones disponibles", "promociones actuales",
+        "descuento especial", "cupon de descuento", "codigo promocional",
+        "alguna oferta", "hay alguna oferta vigente",
+        "tienen combos", "paquetes", "bundles",
+        "descuento por volumen", "compra mayoreo",
+        "descuento estudiante", "descuento por primera compra",
+        "programa de lealtad", "puntos", "acumular puntos",
+        "venta especial", "venta nocturna",
+        "hot sale", "buen fin", "el buen fin",
+        "me pueden hacer un descuento", "hay manera de un descuento",
+        "descuento por pago en efectivo",
+        "tienen algun precio especial", "precio de mayoreo",
+        "oferta del dia", "producto en oferta",
+        "rebaja", "esta en descuento", "tiene descuento"
+      ],
+      "responses": [
+        "¡Tenemos excelentes promociones activas en CompuStore! 🎉\n\n🎮 **Combo Gamer**: Laptop gamer + mouse + audífonos con **15% de descuento**\n\n📚 **Back to School**: 10% de descuento en laptops de línea básica y profesional\n\n⬆️ **Upgrade tu PC**: 20% de descuento en memorias RAM y SSDs al comprar 2 o más\n\n🖱️ **Periféricos**: 2x1 en mousepads y cables seleccionados\n\n💵 **Pago en efectivo**: 5% de descuento adicional en compras mayores a $300\n\n🎓 **Estudiantes**: 8% de descuento con credencial vigente\n\n📩 Suscríbete a nuestro newsletter para recibir ofertas exclusivas y cupones de descuento.\n\n¿Alguna promoción que te interese?",
+        "¡Siempre tenemos promociones! 😊\n\nAhorita hay descuentos en combos gamer, laptops para estudiantes, y si pagas en efectivo tienes un 5% extra.\n\nTambién puedes registrarte en nuestro programa de lealtad para acumular puntos en cada compra. ¿Te interesa alguna promoción en particular?"
+      ],
+      "context_set": "promotions"
+    },
+    {
+      "tag": "specs_comparison",
+      "display_name": "Especificaciones y Comparaciones",
+      "patterns": [
+        "especificaciones", "comparar", "diferencia entre",
+        "cual es mejor", "que me recomiendas", "recomendacion",
+        "intel o amd", "nvidia o amd", "ssd o hdd",
+        "ddr4 o ddr5", "cual conviene", "que procesador es mejor",
+        "que tarjeta grafica es mejor", "que marca es mejor",
+        "asus o lenovo", "hp o dell", "acer o hp",
+        "que me conviene mas", "necesito asesoria",
+        "no se cual elegir", "estoy entre dos opciones",
+        "ventajas y desventajas", "pros y contras",
+        "caracteristicas", "ficha tecnica", "specs",
+        "core i5 o core i7", "core i7 o ryzen 7",
+        "ryzen 5 o ryzen 7", "que generacion es mejor",
+        "vale la pena", "es buena inversion",
+        "cuantos fps da", "rendimiento en juegos",
+        "que tan buena es", "que opinion tienes de",
+        "cual dura mas", "cual tiene mejor calidad",
+        "para que sirve", "que significa",
+        "core i5 o ryzen 5", "rtx o rx",
+        "8gb o 16gb de ram", "que tanta ram necesito",
+        "cuanto almacenamiento necesito", "256gb o 512gb",
+        "laptop o desktop", "armar o comprar armada",
+        "que componentes son compatibles"
+      ],
+      "responses": [
+        "¡Con gusto te ayudo a comparar y elegir! Aquí van las comparaciones más frecuentes:\n\n⚡ **Intel vs AMD (Procesadores):**\n• Intel: Excelente rendimiento en single-core, ideal para gaming a altos FPS\n• AMD: Mejor relación precio/rendimiento, superior en multitarea y multi-core\n• *Recomendación*: Para gaming puro → Intel. Para productividad → AMD.\n\n💾 **SSD vs HDD:**\n• SSD: Hasta 10x más rápido, silencioso, más duradero, menos consumo. **Siempre recomendado.**\n• HDD: Mayor capacidad por menos precio. Bueno como almacenamiento secundario.\n\n🧠 **DDR4 vs DDR5 (RAM):**\n• DDR4: Más económico, maduro, compatible con la mayoría de equipos\n• DDR5: +30% velocidad, mayor eficiencia. Requiere plataformas recientes.\n\n🎮 **NVIDIA RTX vs AMD Radeon RX:**\n• NVIDIA: Mejor ray tracing, DLSS (upscaling con IA), más drivers optimizados\n• AMD: Mejor relación precio/rendimiento en algunos rangos\n\n💻 **¿Laptop o Desktop?**\n• Laptop: Portabilidad y practicidad\n• Desktop: Más potencia por el mismo precio, fácil de actualizar\n\n¿Tienes alguna comparación específica en mente? Cuéntame tu uso y presupuesto y te doy una recomendación personalizada.",
+        "¡Excelente pregunta! Una buena comparación puede ahorrarte mucho dinero.\n\nDime exactamente qué opciones estás considerando y para qué lo vas a usar (gaming, trabajo, estudio, diseño, etc.) y te doy mi recomendación detallada con pros y contras. 😊"
+      ],
+      "context_set": "specs"
+    }
+  ],
+  "synonyms": {
+    "laptop": ["portatil", "notebook", "computadora portatil", "laptops", "portatiles", "compu portatil", "lap"],
+    "computadora": ["pc", "computador", "equipo", "maquina", "compu", "ordenador"],
+    "precio": ["costo", "valor", "cuanto cuesta", "cuanto vale", "cuanto sale", "tarifa"],
+    "comprar": ["adquirir", "conseguir", "obtener", "quiero", "necesito", "busco"],
+    "rapido": ["veloz", "potente", "rendimiento", "rapida", "velocidad"],
+    "barato": ["economico", "accesible", "bajo costo", "barata", "asequible", "modico"],
+    "pantalla": ["monitor", "display", "screen", "monitores"],
+    "teclado": ["keyboard", "teclados"],
+    "raton": ["mouse", "ratones"],
+    "disco duro": ["hdd", "hard drive", "almacenamiento", "disco"],
+    "memoria": ["ram", "memorias"],
+    "tarjeta grafica": ["gpu", "graphics card", "tarjeta de video", "grafica", "graficas"],
+    "procesador": ["cpu", "chip", "procesadores", "micro"],
+    "garantia": ["warranty", "garantias", "cobertura"],
+    "reparacion": ["reparar", "arreglar", "componer", "servicio tecnico"],
+    "envio": ["envios", "entrega", "paquete", "shipping"],
+    "descuento": ["descuentos", "promocion", "promociones", "oferta", "ofertas", "rebaja"]
+  }
+}
